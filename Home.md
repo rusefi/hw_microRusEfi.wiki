@@ -1,1 +1,1 @@
-https://github.com/rusefi/rusefi_documentation/wiki/Hardware_microRusEfi
+https://github.com/rusefi/rusefi/wiki/Hardware_microRusEfi
